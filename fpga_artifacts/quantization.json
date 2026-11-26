@@ -1,0 +1,30 @@
+{
+  "format": "signed two's-complement hex, one value per line",
+  "input_shape": [
+    3,
+    28,
+    28
+  ],
+  "input_scale": 0.0078125,
+  "conv_weight_scale": 0.03720607532290962,
+  "conv_bias_scale": 0.0002906724634602314,
+  "activation_scale": 0.050279469899955624,
+  "fc_weight_scale": 0.001182540312526733,
+  "fc_bias_scale": 5.945750004917199e-05,
+  "conv_weights_shape": [
+    8,
+    3,
+    3,
+    3
+  ],
+  "fc_weights_shape": [
+    2,
+    288
+  ],
+  "test_patch_count": 58,
+  "int8_test_accuracy_percent": 91.37931034482759,
+  "classes": {
+    "0": "Clean",
+    "1": "Dusty"
+  }
+}

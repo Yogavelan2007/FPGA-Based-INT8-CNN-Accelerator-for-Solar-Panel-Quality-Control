@@ -1,0 +1,38 @@
+# Downloaded/raw datasets
+data/
+datasets/
+dataset/
+raw_data/
+
+# Generated training data and model checkpoints
+*.npy
+*.pt
+*.pth
+*.zip
+*.npz
+__pycache__/
+*.py[cod]
+
+# Notebook runtime state
+.ipynb_checkpoints/
+
+# Xilinx Vivado project/run/cache output
+.Xil/
+.cache/
+vivado.jou
+vivado.log
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.dcp
+*.bit
+*.ltx
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
